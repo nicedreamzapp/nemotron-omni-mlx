@@ -4,8 +4,8 @@
 
 <!-- live-stats:start -->
 
-⭐ **3,900** stars across all my GitHub repos ([github.com/nicedreamzapp](https://github.com/nicedreamzapp)) · ⬇️ **93,977** downloads across all my Hugging Face models ([huggingface.co/divinetribe](https://huggingface.co/divinetribe))<br>
-This repo: ⭐ **14** stars · models on Hugging Face: [Nemotron-3-Nano-Omni-30B-Abliterated-MM-bf16](https://huggingface.co/divinetribe/Nemotron-3-Nano-Omni-30B-Abliterated-MM-bf16) · [Nemotron-3-Nano-Omni-30B-Abliterated-MM-8bit](https://huggingface.co/divinetribe/Nemotron-3-Nano-Omni-30B-Abliterated-MM-8bit) · [Nemotron-3-Nano-Omni-30B-Abliterated-MM-4bit](https://huggingface.co/divinetribe/Nemotron-3-Nano-Omni-30B-Abliterated-MM-4bit) (⬇️ **6,428** of those downloads)
+⭐ **3,901** stars across all my GitHub repos ([github.com/nicedreamzapp](https://github.com/nicedreamzapp)) · ⬇️ **95,883** downloads across all my Hugging Face models ([huggingface.co/divinetribe](https://huggingface.co/divinetribe))<br>
+This repo: ⭐ **14** stars · models on Hugging Face: [Nemotron-3-Nano-Omni-30B-Abliterated-MM-bf16](https://huggingface.co/divinetribe/Nemotron-3-Nano-Omni-30B-Abliterated-MM-bf16) · [Nemotron-3-Nano-Omni-30B-Abliterated-MM-8bit](https://huggingface.co/divinetribe/Nemotron-3-Nano-Omni-30B-Abliterated-MM-8bit) · [Nemotron-3-Nano-Omni-30B-Abliterated-MM-4bit](https://huggingface.co/divinetribe/Nemotron-3-Nano-Omni-30B-Abliterated-MM-4bit) (⬇️ **6,563** of those downloads)
 
 <!-- live-stats:end -->
 
