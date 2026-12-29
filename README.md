@@ -264,3 +264,15 @@ Built in Humboldt, CA by [Matt Macosko](https://github.com/nicedreamzapp) · Nic
 [more local-AI work](https://nicedreamzwholesale.com/software/)
 
 <img src="https://raw.githubusercontent.com/nicedreamzapp/nemotron-omni-mlx/baced76e65f75016bb92acee612275a26dd3a0f6/assets/readme/s05-rule.svg" width="100%" alt="">
+
+<!-- ND-MORE:START -->
+
+---
+
+### More from Nice Dreamz LLC
+
+This project is one of many open source tools, apps and hardware builds from Nice Dreamz LLC.
+
+**[See every project and app →](https://nicedreamzwholesale.com/software/)** · [Local AI models](https://nicedreamzwholesale.com/software/local-ai-models/) · [Work with me](https://nicedreamzwholesale.com/software/work-with-me/) · [claude-code-local](https://github.com/nicedreamzapp/claude-code-local)
+
+<!-- ND-MORE:END -->
